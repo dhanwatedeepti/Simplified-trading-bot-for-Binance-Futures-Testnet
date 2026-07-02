@@ -103,8 +103,6 @@ credentials.
 
 ## About the log files in this repo
 
-## About the log files in this repo
-
 `logs/trading_bot.log` contains real request/response log entries from two
 live orders placed against Binance Futures Testnet:
 - a MARKET BUY order (orderId 18371810529)
